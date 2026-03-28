@@ -1,0 +1,220 @@
+@tailwind base;
+  @tailwind components;
+  @tailwind utilities;
+
+  @layer base {
+    :root {
+      --background: 0 0% 100%;
+      --foreground: 222.2 84% 4.9%;
+
+      --card: 0 0% 100%;
+      --card-foreground: 222.2 84% 4.9%;
+
+      --popover: 0 0% 100%;
+      --popover-foreground: 222.2 84% 4.9%;
+
+      --primary: 222.2 47.4% 11.2%;
+      --primary-foreground: 210 40% 98%;
+
+      --secondary: 210 40% 96.1%;
+      --secondary-foreground: 222.2 47.4% 11.2%;
+
+      --muted: 210 40% 96.1%;
+      --muted-foreground: 215.4 16.3% 46.9%;
+
+      --accent: 210 40% 96.1%;
+      --accent-foreground: 222.2 47.4% 11.2%;
+
+      --destructive: 0 84.2% 60.2%;
+      --destructive-foreground: 210 40% 98%;
+
+      --border: 214.3 31.8% 91.4%;
+      --input: 214.3 31.8% 91.4%;
+      --ring: 222.2 84% 4.9%;
+
+      --radius: 0.5rem;
+    }
+
+    .dark {
+      --background: 222.2 84% 4.9%;
+      --foreground: 210 40% 98%;
+
+      --card: 222.2 84% 4.9%;
+      --card-foreground: 210 40% 98%;
+
+      --popover: 222.2 84% 4.9%;
+      --popover-foreground: 210 40% 98%;
+
+      --primary: 210 40% 98%;
+      --primary-foreground: 222.2 47.4% 11.2%;
+
+      --secondary: 217.2 32.6% 17.5%;
+      --secondary-foreground: 210 40% 98%;
+
+      --muted: 217.2 32.6% 17.5%;
+      --muted-foreground: 215 20.2% 65.1%;
+
+      --accent: 217.2 32.6% 17.5%;
+      --accent-foreground: 210 40% 98%;
+
+      --destructive: 0 62.8% 30.6%;
+      --destructive-foreground: 210 40% 98%;
+
+      --border: 217.2 32.6% 17.5%;
+      --input: 217.2 32.6% 17.5%;
+      --ring: 212.7 26.8% 83.9%;
+    }
+  }
+
+  @layer base {
+    * {
+      @apply border-border;
+    }
+    body {
+      @apply bg-background text-foreground;
+    }
+  }
+
+  .flex-center {
+    @apply flex items-center flex-nowrap justify-center;
+  }
+
+  .flex-between {
+    @apply flex items-center flex-nowrap justify-between;
+  }
+
+  .post-btn{
+    @apply flex-center border-x-[1px] dark:border-white border-black border-y-[1px] rounded-full px-3 py-1 hover:bg-gray-300 dark:hover:bg-gray-700;
+  }
+
+  .nav-item{
+    @apply mt-4 mx-[2px] rounded-full font-bold
+  }
+
+  .nav-item2{
+    @apply my-[6px] mx-[2px] rounded-full font-bold
+  }
+
+  .active{
+    @apply font-bold text-blue-600 dark:text-green-600;
+  }
+
+  .viewing-asset{
+    @apply lg:max-h-[calc(100vh-120px)]
+  }
+
+  .hoverableEle{
+    position: relative;
+  }
+  
+  .hoverableEle:hover .showingEle{
+    display: block;
+  }
+  
+  .normHoverableEle:hover .normShowingEle{
+    display: block;
+    visibility: visible;
+  }
+  
+  .normShowingEle{
+    visibility: hidden;
+  }
+  
+  .showingEle{
+    position: absolute;
+    display: none;
+    z-index: 30;
+  }
+
+
+  @media (min-width: 540px) {
+    ::-webkit-scrollbar {
+      width: 10px;
+    }
+    
+    /* Track */
+    ::-webkit-scrollbar-track {
+      box-shadow: inset 0 0 5px grey; 
+      border-radius: 10px;
+    }
+     
+    /* Handle */
+    ::-webkit-scrollbar-thumb {
+      background: rgb(81, 78, 78); 
+      border-radius: 10px;
+    }
+    
+    /* Handle on hover */
+    ::-webkit-scrollbar-thumb:hover {
+      background: #616161; 
+    }
+}
+
+.crpnavBtn{
+  @apply flex-center mx-6;
+}
+
+ul {
+  list-style-type: circle;
+}
+
+p {
+  margin-bottom: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+li {
+  margin-left: 30px;
+}
+
+h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+h4 {
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+h5 {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+h6 {
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.profailsContainer{
+  @apply w-full;
+}
+
+.proBth {
+  @apply text-blue-600 text-sm font-semibold mx-3 min-[450px]:mx-4 my-2 md:my-4 sm:font-bold md:mx-8 md:text-[16px];
+}
+
+.tab {
+  @apply px-2 py-3 md:px-4 hover:bg-blue-200 font-semibold dark:hover:bg-gray-800 hover:border-t-2 border-blue-600 dark:border-green-600;
+}
+
+.activeTab {
+  @apply border-blue-600 dark:border-green-600 border-t-2 text-blue-600 dark:text-green-600;
+}
